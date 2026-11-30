@@ -1,0 +1,16 @@
+# Agustina Ferraro — Portfolio de Diseño Multimedial y Desarrollo Web
+
+> Portfolio profesional de Agustina Andrea Ferraro, Diseñadora Multimedial y Desarrolladora Web Full Stack en Buenos Aires, Argentina.
+
+## Sobre mí
+Técnica Universitaria en Comunicación e Interacción Digital y estudiante avanzada de la Licenciatura en Diseño Multimedial (Universidad Maimónides). Especializada en diseño UX/UI, identidad visual, animación, edición de video y desarrollo web full stack.
+
+## Secciones principales
+- [Inicio](https://agustinaportfolio.vercel.app/): Presentación general, proyectos destacados y servicios.
+- [Proyectos](https://agustinaportfolio.vercel.app/proyectos): Trabajos de diseño multimedia (sincronizados desde Behance) y desarrollo web full stack (desplegados en Vercel).
+- [Contacto](https://agustinaportfolio.vercel.app/#contacto): Formulario de consulta directa y chat en tiempo real.
+
+## Tecnologías y servicios
+- **Diseño & Multimedia:** Figma, Adobe Illustrator, Adobe Photoshop, Adobe After Effects, Adobe Premiere Pro.
+- **Desarrollo Web:** Astro, React, Tailwind CSS, Node.js, Express, MongoDB, Firebase.
+- **Servicios:** Diseño UX/UI, desarrollo web a medida, branding e identidad visual, producción multimedia.
